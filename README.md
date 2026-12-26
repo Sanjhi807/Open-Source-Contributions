@@ -63,5 +63,29 @@ Welcome to my open-source contribution portfolio! This repository documents my c
 
 ---
 
+---
+
+## 3. BharatBox
+
+- **Repository:** [itspsr/bharatbox](https://github.com/itspsr/bharatbox)
+- **Issue:** [#92 – Add a test for unavailable language storage](https://github.com/itspsr/bharatbox/issues/92)
+- **Pull Request:** [#138 – Test language switching without localStorage](https://github.com/itspsr/bharatbox/pull/138)
+- **Branch:** `test/language-without-localstorage-92`
+- **Status:** Open
+
+**Contribution Details:**
+- Added a browser regression test for language switching when browser `localStorage` is unavailable.
+- Simulated a `SecurityError` when accessing browser localStorage.
+- Verified that selecting Hindi navigates successfully to `/hi/`.
+- Verified that the HTML `lang` attribute is correctly set to `hi`.
+- Tested responsive setup pages at 360px, 768px and 1440px.
+
+**Technologies Used:**
+- Python
+- Playwright
+- Docker
+- Git & GitHub
+
+---
 
 *More contributions coming soon!*
