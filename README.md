@@ -88,4 +88,36 @@ Welcome to my open-source contribution portfolio! This repository documents my c
 
 ---
 
+---
+
+## 4. Annapurna
+
+Project: Annapurna
+
+Repository: https://github.com/ShashankS1011/Annapurna
+
+Pull Request: [#367 – Refactor: Centralize notification channel constants](https://github.com/ShashankS1011/Annapurna/pull/367)
+
+Issue: [#326 – Centralize notification channel constants](https://github.com/ShashankS1011/Annapurna/issues/326)
+
+Status: Merged and Closed
+
+Branch: `fix/326-centralize-notification-channel-names`
+
+### Contribution Details
+
+- Centralized notification channel IDs and channel name resource references in `AnnapurnaApp.java`.
+- Eliminated duplicated notification channel constants.
+- Established a single source of truth for notification channel configuration.
+
+### Technologies Used
+
+- Java
+- Android
+- Gradle
+- Git
+- GitHub
+
+---
+
 *More contributions coming soon!*
